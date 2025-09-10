@@ -2,10 +2,7 @@
     --main-color: #20c997;
     --secondray-color: #4c4d4d;
 }
- .container,.section{
-  max-width: 100%;
-  width: 100%;
-}
+
 html,body{
   overflow-x: hidden;
 }

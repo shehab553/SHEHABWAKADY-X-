@@ -544,6 +544,18 @@ transform: translate(-50%, -50%);
   .said{
     background-color: red;
   }
+  .setting-ico {
+    background-color: #555;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    z-index: 2000;
+}
+
+.slide-down {
+    bottom: 10px;
+
+}
+
 
 
 

@@ -9,7 +9,7 @@ html,body{
 *{
     margin: 0%;
     padding: 0%;
-    box-sizing: border-box;
+    
     }
     
     body {
@@ -555,6 +555,8 @@ transform: translate(-50%, -50%);
     bottom: 10px;
 
 }
+
+
 
 
 
